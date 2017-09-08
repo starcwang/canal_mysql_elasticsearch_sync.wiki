@@ -33,4 +33,5 @@ request：
 <td>500</td>
 </tr>
 </table>    
-example: `http://localhost:8828/sync/byTable?database=info&table=user&stepSize=500`
+example: 
+`http://localhost:8828/sync/byTable?database=info&table=user&stepSize=500`

@@ -92,7 +92,7 @@ vim logs/info.log
 ```
 #### 7.关闭
 ```bash
-vim bin/stop.sh
+sh bin/stop.sh
 ```
 
 --------------

@@ -32,6 +32,20 @@ request：
 <td>每次读取数据量，默认500</td>
 <td>500</td>
 </tr>
+<tr>  
+<td>from</td>
+<td>否</td>
+<td>Long</td>
+<td>开始同步的起始主键，默认是数据库中的最小主键</td>
+<td>1</td>
+</tr>
+<tr>  
+<td>to</td>
+<td>否</td>
+<td>Long</td>
+<td>开始同步的结束主键，默认是数据库中的最大主键</td>
+<td>100000</td>
+</tr>
 </table>  
 
   

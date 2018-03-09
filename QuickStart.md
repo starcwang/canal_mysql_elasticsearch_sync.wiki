@@ -3,7 +3,7 @@
 #### 1.环境准备
 - jdk 1.8+
 - Mysql 和 Elasticsearch 5.0+
-- canal （本服务基于*canal*，首先确保安装好canal并确保能正常工作。[canal安装说明](https://github.com/alibaba/canal/wiki/QuickStart)）
+- canal v1.0.24（本服务基于*canal*，首先确保安装好canal并确保能正常工作。[canal安装说明](https://github.com/alibaba/canal/wiki/QuickStart)）
 
 #### 2.下载*canal-mysql-elasticsearch-sync*
 访问[https://github.com/starcwang/canal_mysql_elasticsearch_sync/releases](https://github.com/starcwang/canal_mysql_elasticsearch_sync/releases)
